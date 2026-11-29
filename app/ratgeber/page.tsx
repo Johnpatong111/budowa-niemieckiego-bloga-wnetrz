@@ -6,13 +6,13 @@ import { OG_IMAGE } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Ratgeber: Rechner und praktische Tipps für Ihr Zuhause',
   description:
-    'Lumen, Farbmenge und LED-Ersparnis kostenlos berechnen: verständliche Rechner und Schritt-für-Schritt-Ratgeber für Beleuchtung, Renovierung und ein komfortables Zuhause.',
+    'Lumen, Farbmenge und LED-Ersparnis kostenlos berechnen: verständliche Rechner und praktische Schritt-für-Schritt-Ratgeber für Ihr Zuhause und Wohnen.',
   alternates: { canonical: '/ratgeber' },
   openGraph: {
     url: '/ratgeber',
     title: 'Ratgeber: Rechner und praktische Tipps für Ihr Zuhause',
     description:
-      'Lumen, Farbmenge und LED-Ersparnis kostenlos berechnen: verständliche Rechner und Schritt-für-Schritt-Ratgeber für Beleuchtung, Renovierung und ein komfortables Zuhause.',
+      'Lumen, Farbmenge und LED-Ersparnis kostenlos berechnen: verständliche Rechner und praktische Schritt-für-Schritt-Ratgeber für Ihr Zuhause und Wohnen.',
       images: [OG_IMAGE],
   },
 }
