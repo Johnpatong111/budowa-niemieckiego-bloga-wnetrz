@@ -6,13 +6,13 @@ import { OG_IMAGE } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Ratgeber: Rechner und praktische Tipps für Ihr Zuhause',
   description:
-    'Praktische Ratgeber und Rechner rund um Beleuchtung, Energie und Renovierung für ein schöneres Zuhause.',
+    'Lumen, Farbmenge und LED-Ersparnis kostenlos berechnen: verständliche Rechner und Schritt-für-Schritt-Ratgeber für Beleuchtung, Renovierung und ein komfortables Zuhause.',
   alternates: { canonical: '/ratgeber' },
   openGraph: {
     url: '/ratgeber',
     title: 'Ratgeber: Rechner und praktische Tipps für Ihr Zuhause',
     description:
-      'Lumen, Farbmenge und LED-Ersparnis berechnen – plus Schritt-für-Schritt-Anleitungen für Renovierung und Alltag.',
+      'Lumen, Farbmenge und LED-Ersparnis kostenlos berechnen: verständliche Rechner und Schritt-für-Schritt-Ratgeber für Beleuchtung, Renovierung und ein komfortables Zuhause.',
       images: [OG_IMAGE],
   },
 }
@@ -40,6 +40,29 @@ export default function RatgeberPage() {
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
             {tools.map(([title, description, href]) => <Link key={href} href={href} className="border border-[#292a24]/15 bg-[#eee8df] p-5 transition-colors hover:border-[#ad613d]"><h3 className="font-serif text-xl">{title}</h3><p className="mt-3 text-sm leading-6 text-[#292a24]/65">{description}</p><span className="mt-5 block text-xs font-semibold uppercase tracking-[0.12em] text-[#ad613d]">Zum Rechner →</span></Link>)}
           </div>
+        </section>
+
+        <section className="mt-16 border-t border-[#292a24]/15 pt-10">
+          <h2 className="font-serif text-3xl">So arbeiten die Rechner</h2>
+          <p className="mt-4 text-base leading-7 text-[#292a24]/75">
+            Alle Werkzeuge verwenden öffentlich dokumentierte Richtwerte und nachvollziehbare Formeln. Der
+            Lumen-Rechner multipliziert die Raumfläche mit einem Richtwert pro Quadratmeter, der sich nach der
+            Nutzung richtet. Der Farbmengen-Rechner zieht Fenster und Türen von der Wandfläche ab und
+            berücksichtigt Ergiebigkeit, Anzahl der Anstriche und eine Reserve. Der LED-Ersparnis-Rechner
+            vergleicht die Leistungsaufnahme, die tägliche Brenndauer und den Strompreis.
+          </p>
+          <p className="mt-3 text-base leading-7 text-[#292a24]/75">
+            Die Ergebnisse sind Orientierungswerte, keine Messung vor Ort. Raumhöhe, Untergrund, Tageslicht,
+            Leuchtenwirkungsgrad und persönliches Empfinden können den tatsächlichen Bedarf verändern. Nutzen
+            Sie den berechneten Korridor als Startpunkt, prüfen Sie die örtlichen Gegebenheiten und planen Sie
+            bei sicherheitsrelevanten Arbeiten einen Fachbetrieb ein.
+          </p>
+          <p className="mt-3 text-base leading-7 text-[#292a24]/75">
+            Neben den Rechnern finden Sie Schritt-für-Schritt-Anleitungen zu Feuchtigkeit, Heizung, Fenstern,
+            Reinigung und Gartenpflege. Jeder Beitrag nennt Werkzeuge, typische Fehler und die Grenzen der
+            Eigenleistung. So lässt sich vorab einschätzen, ob ein Problem selbst lösbar ist oder professionelle
+            Hilfe braucht.
+          </p>
         </section>
 
         <section aria-labelledby="ratgeber-artikel" className="mt-16">

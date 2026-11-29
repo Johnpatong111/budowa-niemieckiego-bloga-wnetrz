@@ -8,7 +8,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: SITE.title,
-    template: '%s | raumgefühl',
+    // Kein Marken-Suffix: Der Suffix würde jeden Seitentitel um 14 Zeichen
+    // verlängern und die 60-Zeichen-Grenze in den Suchergebnissen sprengen.
+    template: '%s',
   },
   description: SITE.description,
   applicationName: SITE.name,

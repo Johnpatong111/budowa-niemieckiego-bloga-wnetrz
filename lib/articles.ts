@@ -73,7 +73,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'vinylboden-fliesenoptik',
-    title: 'Vinylboden Fliesenoptik: Küchenboden, Kosten und Verlegung',
+    title: 'Vinylboden Fliesenoptik: Küchenboden und Verlegung',
     category: 'Interieur',
     categorySlug: 'interieur',
     dateIso: '2026-10-26',
@@ -87,7 +87,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'natuerliche-materialien-fuer-mehr-ruhe',
-    title: 'Die neue Ruhe: Warum natürliche Materialien Räume verändern',
+    title: 'Die neue Ruhe: Natürliche Materialien im Wohnraum',
     category: 'Interieur',
     categorySlug: 'interieur',
     dateIso: '2026-10-05',
@@ -113,7 +113,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'fenster-einstellen-winter',
-    title: 'Fenster im Wintermodus einstellen: Anpressdruck richtig justieren',
+    title: 'Fenster im Wintermodus: Anpressdruck richtig justieren',
     category: 'Zuhause',
     categorySlug: 'zuhause',
     dateIso: '2026-10-15',
@@ -140,7 +140,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'gartenbeleuchtung-solar',
-    title: 'Gartenbeleuchtung Solar: Lohnt sich das und worauf kommt es an?',
+    title: 'Gartenbeleuchtung Solar: Lohnt sich das wirklich?',
     category: 'Garten',
     categorySlug: 'garten',
     dateIso: '2026-10-16',
@@ -168,7 +168,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'kleine-wohnung-einrichten',
-    title: 'Kleine Wohnung einrichten: 10 Tipps für mehr Platz und Licht',
+    title: 'Kleine Wohnung einrichten: 10 Tipps für mehr Licht',
     category: 'Interieur',
     categorySlug: 'interieur',
     dateIso: '2026-10-16',
@@ -181,7 +181,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'rasen-vertikutieren',
-    title: 'Rasen vertikutieren: Der beste Zeitpunkt und die richtige Methode',
+    title: 'Rasen vertikutieren: Zeitpunkt und richtige Methode',
     category: 'Garten',
     categorySlug: 'garten',
     dateIso: '2026-10-17',
@@ -221,7 +221,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'lichtplanung-wohnzimmer',
-    title: 'Lichtplanung Wohnzimmer: Wie viele Lumen und welche Lichtfarbe?',
+    title: 'Lichtplanung Wohnzimmer: Lumen und Lichtfarbe',
     category: 'Beleuchtung',
     categorySlug: 'beleuchtung',
     dateIso: '2026-10-20',
@@ -248,7 +248,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'garten-winterfest-machen',
-    title: 'Garten winterfest machen: Checkliste für Oktober und November',
+    title: 'Garten winterfest machen: Checkliste für den Herbst',
     category: 'Garten',
     categorySlug: 'garten',
     dateIso: '2026-10-22',
@@ -275,7 +275,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'dimmbare-led-auswaehlen',
-    title: 'Dimmbare LED richtig auswählen: Worauf Sie beim Kauf achten sollten',
+    title: 'Dimmbare LED auswählen: Darauf kommt es an',
     category: 'Beleuchtung',
     categorySlug: 'beleuchtung',
     dateIso: '2026-10-24',
@@ -303,7 +303,7 @@ const HANDWRITTEN_ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'led-beleuchtungssysteme',
-    title: 'LED-Beleuchtungssysteme: Aufbau, Vorteile und Einsatzbereiche',
+    title: 'LED-Beleuchtungssysteme: Aufbau, Vorteile, Einsatz',
     category: 'Beleuchtung',
     categorySlug: 'beleuchtung',
     dateIso: '2026-10-10',

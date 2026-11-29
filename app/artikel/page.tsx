@@ -81,6 +81,35 @@ export default function ArtikelIndexPage() {
           ))}
         </div>
 
+        <section className="mt-12 grid gap-8 border-t border-[#292a24]/15 pt-10 md:grid-cols-2">
+          <div>
+            <h2 className="font-serif text-3xl leading-tight tracking-[-0.03em]">So finden Sie den passenden Ratgeber</h2>
+            <p className="mt-4 text-base leading-7 text-[#292a24]/75">
+              Die Artikel sind nach Themen sortiert und beginnen jeweils mit der Frage, die im Alltag wirklich
+              auftaucht: Warum wird der Heizkörper nicht warm? Welche Wandfarbe passt zum Licht im Raum? Wie oft
+              muss ein Rasen vertikutiert werden? Von dort führen sie Schritt für Schritt zur Lösung.
+            </p>
+            <p className="mt-3 text-base leading-7 text-[#292a24]/75">
+              Jeder Beitrag nennt die notwendigen Werkzeuge, typische Fehler und die Grenzen der Eigenleistung.
+              Bei Elektro-, Gas- oder Statikarbeiten verweisen wir bewusst auf Fachbetriebe. So lässt sich vorab
+              einschätzen, ob ein Problem selbst lösbar ist oder professionelle Hilfe braucht.
+            </p>
+          </div>
+          <div>
+            <h2 className="font-serif text-3xl leading-tight tracking-[-0.03em]">Ratgeber, Rechner und Kategorien</h2>
+            <p className="mt-4 text-base leading-7 text-[#292a24]/75">
+              Neben den Artikeln stehen kostenlose Rechner für Lichtmenge, Farbbedarf und LED-Ersparnis bereit.
+              Sie liefern Orientierungswerte für die erste Planung und ersetzen keine Messung vor Ort. Wer schnell
+              ein Thema sucht, startet über die Kategorie-Chips oben oder über die verwandten Beiträge am Ende
+              eines Artikels.
+            </p>
+            <p className="mt-3 text-base leading-7 text-[#292a24]/75">
+              Neue Anleitungen erscheinen regelmäßig. Ältere Beiträge werden bei wesentlichen Änderungen
+              aktualisiert und mit einem Datum versehen, damit Sie erkennen, auf welchem Stand die Empfehlung ist.
+            </p>
+          </div>
+        </section>
+
         <div className="mt-14 grid gap-10 border-t border-[#292a24]/15 pt-10 md:grid-cols-2 lg:grid-cols-3">
           {articles.map((article) => (
             <article key={article.slug} className="group">

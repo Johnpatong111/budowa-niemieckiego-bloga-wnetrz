@@ -4,7 +4,7 @@ import type { ArticleMeta } from './articles'
 export const GENERATED_ARTICLES: ArticleMeta[] = [
   {
     "slug": "kalk-im-bad-entfernen",
-    "title": "Kalk im Bad entfernen: Was hilft und was die Armatur zerstört",
+    "title": "Kalk im Bad entfernen: Was hilft und was schadet",
     "category": "Zuhause",
     "categorySlug": "zuhause",
     "dateIso": "2026-11-11",

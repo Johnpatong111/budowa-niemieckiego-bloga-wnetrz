@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowUpRight } from 'lucide-react'
 import { CATEGORIES, categoryUrl, formatGermanDate, getArticlesByCategory, getCategory } from '@/lib/articles'
+import { CATEGORY_GUIDES } from '@/lib/category-content'
 import { SITE, OG_IMAGE } from '@/lib/site'
 
 export const dynamicParams = false
@@ -39,6 +40,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   if (!category) notFound()
 
   const articles = getArticlesByCategory(category.slug)
+  const guide = CATEGORY_GUIDES[category.slug]
 
   const jsonLd = [
     {
@@ -134,6 +136,36 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         {articles.length === 0 && (
           <p className="mt-16 text-base text-[#292a24]/65">In dieser Kategorie sind noch keine Artikel erschienen.</p>
         )}
+
+        <section className="mt-16 border-t border-[#292a24]/15 pt-12">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#ad613d]">{guide.eyebrow}</p>
+          <h2 className="mt-3 max-w-2xl font-serif text-4xl leading-tight tracking-[-0.04em] text-[#292a24] sm:text-5xl">
+            {guide.heading}
+          </h2>
+          <div className="mt-8 grid gap-10 md:grid-cols-2">
+            {guide.sections.map((section) => (
+              <section key={section.heading}>
+                <h3 className="font-serif text-2xl leading-tight text-[#292a24]">{section.heading}</h3>
+                {section.paragraphs.map((paragraph) => (
+                  <p key={paragraph} className="mt-4 max-w-xl text-sm leading-7 text-[#292a24]/75">
+                    {paragraph}
+                  </p>
+                ))}
+              </section>
+            ))}
+          </div>
+          <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3">
+            {guide.links.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="inline-flex items-center gap-2 border-b border-[#292a24] pb-1 text-xs font-semibold uppercase tracking-[0.14em] hover:border-[#ad613d] hover:text-[#ad613d]"
+              >
+                {link.label} <ArrowUpRight size={13} />
+              </Link>
+            ))}
+          </div>
+        </section>
 
         <div className="mt-16 flex flex-wrap gap-6 border-t border-[#292a24]/15 pt-8">
           {CATEGORIES.filter((item) => item.slug !== category.slug).map((item) => (

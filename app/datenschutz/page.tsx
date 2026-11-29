@@ -55,7 +55,23 @@ export default function DatenschutzPage() {
           </section>
 
           <section>
-            <h2 className="font-serif text-3xl leading-tight">7. Aktualisierung</h2>
+            <h2 className="font-serif text-3xl leading-tight">7. Speicherdauer</h2>
+            <p className="mt-4">Personenbezogene Daten werden nur so lange gespeichert, wie es für den jeweiligen Zweck erforderlich ist oder gesetzliche Aufbewahrungsfristen bestehen. Technische Server-Logs werden regelmäßig automatisch gelöscht. Wenn Sie uns per E-Mail kontaktieren, speichern wir Ihre Nachricht und die zugehörige Korrespondenz, bis die Anfrage abgeschlossen ist und keine gesetzlichen Pflichten entgegenstehen.</p>
+          </section>
+
+          <section>
+            <h2 className="font-serif text-3xl leading-tight">8. Empfänger und Drittland</h2>
+            <p className="mt-4">Eine Weitergabe personenbezogener Daten erfolgt nur, wenn sie zur Bereitstellung der Website, zur Bearbeitung Ihrer Anfrage oder aufgrund einer gesetzlichen Verpflichtung erforderlich ist. Hosting und Analyse können durch Dienstleister außerhalb der Europäischen Union erfolgen. In diesem Fall werden geeignete Garantien nach der DSGVO zugrunde gelegt, etwa Standardvertragsklauseln oder ein Angemessenheitsbeschluss.</p>
+            <p className="mt-3">Wir verkaufen keine personenbezogenen Daten und geben keine Daten zu Werbezwecken an Dritte weiter.</p>
+          </section>
+
+          <section>
+            <h2 className="font-serif text-3xl leading-tight">9. Kontakt in Datenschutzfragen</h2>
+            <p className="mt-4">Bei Fragen zur Verarbeitung Ihrer Daten, zu Auskunftsersuchen oder zur Ausübung Ihrer Rechte erreichen Sie uns unter der im Impressum genannten E-Mail-Adresse. Wir bearbeiten Anfragen in der Regel innerhalb eines Monats. Wenn Sie mit unserer Antwort nicht einverstanden sind, können Sie sich bei der zuständigen Datenschutzaufsichtsbehörde beschweren.</p>
+          </section>
+
+          <section>
+            <h2 className="font-serif text-3xl leading-tight">10. Aktualisierung</h2>
             <p className="mt-4">Wir können diese Datenschutzerklärung anpassen, wenn sich die Website, eingesetzte Dienste oder rechtliche Vorgaben ändern. Es gilt die jeweils auf dieser Seite veröffentlichte Fassung.</p>
           </section>
         </div>

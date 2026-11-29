@@ -83,6 +83,34 @@ export default function ImpressumPage() {
           </section>
 
           <section>
+            <h2 className="font-serif text-3xl leading-tight">Werbung und bezahlte Platzierungen</h2>
+            <p className="mt-4">
+              Einzelne Beiträge können bezahlte Platzierungen enthalten. Diese sind am Label „Anzeige“ direkt am
+              Titel und am Ende des Beitrags erkennbar. Bezahlte Inhalte werden nicht als redaktionelle Empfehlung
+              ausgegeben und fließen nicht in die Bewertung von Produkten oder Dienstleistungen ein.
+            </p>
+            <p className="mt-3">
+              Für externe Links zu Shops, Herstellern oder Dienstleistern sind ausschließlich deren Betreiber
+              verantwortlich. Preis- und Produktangaben können sich ändern; maßgeblich sind die Angaben des
+              jeweiligen Anbieters zum Zeitpunkt des Kaufs.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-serif text-3xl leading-tight">Bild- und Inhaltsrechte</h2>
+            <p className="mt-4">
+              Die auf dieser Website verwendeten Texte, Grafiken und Bilder sind urheberrechtlich geschützt.
+              Eine Übernahme oder Bearbeitung außerhalb der gesetzlichen Grenzen bedarf der vorherigen
+              schriftlichen Zustimmung. Zitate mit Quellenangabe bleiben selbstverständlich möglich.
+            </p>
+            <p className="mt-3">
+              Screenshots und Produktabbildungen dienen der Illustration und stellen keine Kaufempfehlung dar.
+              Falls Sie eine Rechtsverletzung vermuten, kontaktieren Sie uns bitte mit einer kurzen Beschreibung
+              und dem Fundort, damit wir den Sachverhalt prüfen und die betroffene Stelle gegebenenfalls entfernen.
+            </p>
+          </section>
+
+          <section>
             <h2 className="font-serif text-3xl leading-tight">Urheberrecht</h2>
             <p className="mt-4">
               Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen

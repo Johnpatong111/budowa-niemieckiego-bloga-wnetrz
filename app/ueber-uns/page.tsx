@@ -100,6 +100,24 @@ export default function UeberUnsPage() {
           </section>
 
           <section>
+            <h2 className="font-serif text-3xl leading-tight text-[#292a24]">Wie Themen ausgewählt und geprüft werden</h2>
+            <p className="mt-4">
+              Wir orientieren uns an Fragen, die bei Renovierung und Haushalt tatsächlich auftreten. Vor der
+              Veröffentlichung prüfen wir Herstellerangaben, Normen und öffentlich zugängliche Empfehlungen von
+              Verbraucher- und Umweltorganisationen. Bei Preisen nennen wir einen Korridor und kennzeichnen ihn
+              als Erfahrungswert, weil regionale Unterschiede und aktuelle Marktlagen die tatsächlichen Kosten
+              verändern.
+            </p>
+            <p className="mt-3">
+              Themen mit Sicherheitsrelevanz werden bewusst begrenzt: Wir beschreiben, wie Sie eine Gefahr erkennen
+              und wann Sie einen Fachbetrieb rufen, nicht wie Sie an Gas-, Elektro- oder Statikbauteilen selbst
+              arbeiten. Jeder Beitrag nennt zudem, auf welchem Stand er ist. Wenn Sie einen veralteten Preis, eine
+              missverständliche Formulierung oder einen fachlichen Fehler finden, senden Sie uns bitte Fundstelle
+              und kurze Erläuterung.
+            </p>
+          </section>
+
+          <section>
             <h2 className="font-serif text-3xl leading-tight text-[#292a24]">Kontakt und Korrekturen</h2>
             <p className="mt-4">
               Sie haben einen Fehler gefunden oder eine Frage zu einer Anleitung? Schreiben Sie uns an{' '}

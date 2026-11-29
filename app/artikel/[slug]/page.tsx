@@ -340,7 +340,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = articles[slug as ArticleSlug]
   const meta = getArticle(slug)
 
-  if (!article || !meta) {
+  // Generierte Artikel stehen nur in `ARTICLES` (und ggf. in RICH_ARTICLES),
+  // nicht im lokalen Legacy-Objekt `articles`. Die frühere Prüfung auf
+  // `!article` hat deshalb für alle Pipeline-Artikel Noindex + Canonical "/"
+  // erzeugt, obwohl die Seite vollständig ausgeliefert wurde.
+  const hasContent = Boolean(meta && (RICH_ARTICLES[meta.slug] || article))
+
+  if (!meta || !hasContent) {
     return { title: 'Artikel nicht gefunden', robots: { index: false, follow: true } }
   }
 

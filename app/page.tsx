@@ -169,6 +169,47 @@ export default function Page() {
         </div>
       </section>
 
+      <section id="wissen" className="mx-auto max-w-[1380px] px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
+        <div className="grid gap-10 border-t border-[#292a24]/20 pt-12 md:grid-cols-[0.8fr_1.2fr]">
+          <div>
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#ad613d]">Wissen, das weiterhilft</p>
+            <h2 className="max-w-sm font-serif text-4xl leading-tight tracking-[-0.04em] sm:text-5xl">
+              Ein Zuhause, das im Alltag funktioniert.
+            </h2>
+          </div>
+          <div className="max-w-2xl text-base leading-8 text-[#292a24]/75">
+            <p>
+              raumgefühl ist kein Katalog und keine Sammlung von Wohnideen ohne Kontext. Wir erklären, wie Licht,
+              Materialien und technische Details zusammenwirken – und welche Entscheidung im Alltag wirklich trägt.
+              Jeder Ratgeber beginnt mit der Ursache, nennt die notwendigen Schritte und zeigt, wann professionelle
+              Hilfe die bessere Wahl ist.
+            </p>
+            <p className="mt-4">
+              Dazu gehören konkrete Werkzeuge: Mit dem Lumen-Rechner schätzen Sie die Lichtmenge für einen Raum,
+              mit dem Farbmengen-Rechner den Materialbedarf für Wände und Decken. Der LED-Ersparnis-Rechner
+              vergleicht Stromkosten und Amortisation, bevor Sie Leuchtmittel austauschen. Alle Ergebnisse sind
+              Orientierungswerte, die Sie an Raumhöhe, Untergrund und persönliche Bedürfnisse anpassen.
+            </p>
+            <p className="mt-4">
+              Neue Beiträge erscheinen regelmäßig zu Renovierung, Beleuchtung, Feuchtigkeit und Gartenpflege.
+              Wenn Sie ein Thema vermissen oder einen Fehler entdecken, schreiben Sie uns – wir prüfen Hinweise
+              und aktualisieren die Inhalte.
+            </p>
+            <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
+              <Link href="/artikel" className="border-b border-[#292a24] pb-1 text-xs font-semibold uppercase tracking-[0.14em] hover:border-[#ad613d] hover:text-[#ad613d]">
+                Alle Ratgeber
+              </Link>
+              <Link href="/ratgeber" className="border-b border-[#292a24] pb-1 text-xs font-semibold uppercase tracking-[0.14em] hover:border-[#ad613d] hover:text-[#ad613d]">
+                Rechner entdecken
+              </Link>
+              <Link href="/ueber-uns" className="border-b border-[#292a24] pb-1 text-xs font-semibold uppercase tracking-[0.14em] hover:border-[#ad613d] hover:text-[#ad613d]">
+                Redaktion &amp; Methodik
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="themen" className="mx-auto grid max-w-[1380px] gap-8 px-5 py-16 sm:px-8 md:grid-cols-[0.8fr_1.2fr] lg:px-12 lg:py-24">
         <div>
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#ad613d]">Unsere Themen</p>
